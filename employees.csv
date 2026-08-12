@@ -1,0 +1,10 @@
+employee_id,name,role,department,manager_id,manager_name,cost_center,location
+E1001,Virat Kohli,Software Engineer,Engineering,E2001,Jane Smith,CC-ENG-01,Dallas
+E1002,Elon Musk,Analyst,Finance,E2002,John Doe,CC-PROD-02,San Francisco
+E1003,Serena Williams,Sales Representative,Sales,E2003,Mary Johnson,CC-DATA-03,New York
+E1004,LeBron James,contractor,Engineering,E2004,James Brown,CC-DES-04,Los Angeles
+E2001,Jane Smith,Manager,Engineering,E3001,Sofia Kaur,CC-QA-05,Chicago
+E2002,John Doe,Manager,Engineering,E3001,Sofia Kaur,CC-OPS-06,Houston
+E3001,Sofia Kaur,Director,Operations,E4001,Linda Martinez,CC-SEC-07,Phoenix
+E4001,Linda Martinez,VP,Finance,,,CC-IT-08,Miami
+

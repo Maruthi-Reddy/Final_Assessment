@@ -1,0 +1,37 @@
+{
+    "currency": "USD",
+    "auto_approve_limit": 500,
+    "hard_reject_limit" : 25000,
+    "tiers": [
+        {"min": 0, "max": 500,"required_approver": "none","note":" Auto-approval limit"},
+        {"min": 501, "max": 2500,"required_approver": "manager","note":" Requires manager approval"},
+        {"min": 2500, "max": 10000,"required_approver": "director","note":" Requires director approval"},
+        {"min": 10001, "max": 25000,"required_approver": "vp_finance","note":" Requires VP Finance approval"}
+    ],
+    
+    "category_overrides":{
+        "international_travel": {
+            "min_approver":"director",
+            "reason":"International travel requires director approval regardless of amount."
+        },
+        "client_entertainment": {
+            "min_approver":"manager",
+            "reason":"Client entertainment expenses require manager approval regardless of amount."
+
+    }},
+    "contractor_rules": {
+        "max_self_service": 0,
+        "note":"Contractors require director approval for any expense."
+    
+    },
+    "approver_rank":[
+        "none",
+        "manager",
+        "director",
+        "vp_finance"],
+        
+    "required_fields":{"travel":["destination","start_date","end_date","purpose"],
+                      "expense":["purpose"],
+                      "equipment":["purpose"]
+                    }
+                }
